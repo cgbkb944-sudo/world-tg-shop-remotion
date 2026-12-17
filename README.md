@@ -22,3 +22,6 @@ npm run render
 ```
 
 Композиция: `WorldTGShopStory`.
+
+
+Video rendering is triggered automatically when the main branch is updated.
