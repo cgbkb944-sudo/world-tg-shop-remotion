@@ -1,0 +1,21 @@
+{
+  "name": "worldtgshop-remotion-story",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts WorldTGShopStory out/worldtgshop-story.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.544",
+    "@remotion/transitions": "4.0.544",
+    "remotion": "4.0.544",
+    "react": "19.0.0",
+    "react-dom": "19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.0.0",
+    "@types/node": "22.0.0",
+    "typescript": "5.7.3"
+  }
+}
