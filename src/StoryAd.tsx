@@ -73,7 +73,6 @@ export const StoryAd: React.FC = () => {
       <div style={{ fontSize: 21, letterSpacing: 3, color: scene.accent, fontWeight: 900, marginBottom: 17 }}>{scene.kicker}</div>
       <div style={{ fontSize: idx === 1 ? 43 : 58, fontWeight: 900, lineHeight: 1.06, letterSpacing: idx === 1 ? 0 : 1, textShadow: "0 4px 26px #36e4ff55" }}>{scene.title}</div>
       <div style={{ fontSize: 27, color: "#c8ddeb", marginTop: 18, lineHeight: 1.25 }}>{scene.sub}</div>
-      {#}
     </div>
     {idx === 1 ? <div style={{ position: "absolute", top: 965, left: 60, right: 60, display: "flex", flexDirection: "column", alignItems: "center", gap: 13, opacity: sceneOpacity }}>
       <ProductPill icon="⭐" label="TELEGRAM STARS" color="#43eaff" />
