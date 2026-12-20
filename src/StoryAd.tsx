@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, interpolate, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Audio, interpolate, useCurrentFrame } from "remotion";
 
 const cyan = "#36e4ff";
 const white = "#f4fbff";
@@ -47,5 +47,5 @@ export const StoryAd:React.FC = () => {
    <div style={{fontSize:29,fontWeight:900,color:cyan,textShadow:"0 0 18px #36e4ff88"}}>@world_tg_shop</div>
   </div>
   <div style={{position:"absolute",bottom:48,left:58,right:58,height:5,background:"#17334a",borderRadius:5}}><div style={{height:5,width:(f/900*100)+"%",background:cyan,borderRadius:5}}/></div>
- </AbsoluteFill>;
+  <Audio src="https://elevenlabsusercontent.com/database/workspace/b6e9f77c317f4ea4910987ad9c5b8c53/content_generation/XIfJTOrn6mUUbwofAyvh/voUkj1EDoi2yyljzgwqG/content.mp3?Expires=1797973200&KeyName=assets-cdn-key-1&Signature=E3wxg0_xqochpCMqH4rjCFNy_H4=" volume={1} playbackRate={1.08} />\n </AbsoluteFill>;
 };
