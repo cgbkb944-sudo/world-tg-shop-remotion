@@ -2,7 +2,7 @@ import React from "react";
 import { AbsoluteFill, Audio, interpolate, useCurrentFrame } from "remotion";
 
 const cyan = "#43eaff";
-const voice = "https://elevenlabsusercontent.com/database/workspace/b6e9f77c317f4ea4910987ad9c5b8c53/content_generation/oZDcmgva0uxtFfi8jVf2/i6VqmeSG5ttvaSEJH3Ix/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v4_Russian-languag_2026-12-20T20%3A34%3A59.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v4_Russian-languag_2026-12-20T20%253A34%253A59.mp3&Expires=1797973200&KeyName=assets-cdn-key-1&Signature=5o5dzdBCSRObx22nDDiWFk6R8W8=";
+const voice = "https://elevenlabsusercontent.com/database/workspace/b6e9f77c317f4ea4910987ad9c5b8c53/content_generation/zfw8MVcEVaIe6p5ZChnB/bEiJO3A8id1nIVeUW0aM/content.mp3?Expires=1798005600&KeyName=assets-cdn-key-1&Signature=OatMO04uRR_9NwaWiF9ph8htVsg=";
 const scenes = [
   { kicker: "ТВОЙ МАГАЗИН ПРЯМО В TELEGRAM", title: "WORLD TG SHOP", sub: "Всё нужное — в одном месте", accent: "#24dfff" },
   { kicker: "ВЫБИРАЙ И ПОКУПАЙ", title: "ЗВЁЗДЫ • PREMIUM • ИГРЫ", sub: "Удобный каталог. Быстрое оформление.", accent: "#9b8cff" },
