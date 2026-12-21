@@ -29,7 +29,7 @@ const CatMascot: React.FC<{ frame: number }> = ({ frame }) => {
 
 const VoltMascot: React.FC<{ frame: number }> = ({ frame }) => {
   const bob = Math.sin(frame / 10 + 1.4) * 9;
-  return <div style={{ position: "relative", width: 270, height: 325, transform: `translateY(${bob}px)`, filter: "drop-shadow(0 22px 24px #0009)" }}>
+  return <div style={{ position: "relative", width: 270, height: 325, transform: `translateY(${bob}px)`, filter: "drop-shadow(0 10px 12px #0007)" }}>
     <div style={{ position: "absolute", top: 48, left: 27, width: 216, height: 214, borderRadius: 58, background: "linear-gradient(145deg,#345e9b,#101a35 70%)", border: "4px solid #9aaaff", boxShadow: "0 0 18px #6375ff44,inset 0 0 14px #aab8ff12" }}>
       <div style={{ position: "absolute", top: 67, left: 34, right: 34, height: 52, borderRadius: 28, background: "#071426", border: "2px solid #b4c1ff", display: "flex", alignItems: "center", justifyContent: "center", gap: 22 }}>
         <div style={{ width: 19, height: 19, borderRadius: "50%", background: "#a9f5ff", boxShadow: "0 0 18px #7ceaff" }} />
@@ -67,7 +67,7 @@ export const StoryAd: React.FC = () => {
       <div style={{ width: 180, height: 3, margin: "15px auto 0", borderRadius: 4, background: "linear-gradient(90deg,transparent,#43eaff,transparent)" }} />
     </div>
     <div style={{ position: "absolute", top: 255, left: 0, right: 0, display: "flex", justifyContent: "center", alignItems: "center", gap: 4, opacity: fadeIn }}>
-      <CatMascot frame={f} /><ColtMascot frame={f} />
+      <CatMascot frame={f} /><VoltMascot frame={f} />
     </div>
     <div style={{ position: "absolute", top: 730, left: 42, right: 42, textAlign: "center", opacity: sceneOpacity, transform: `translateY(${rise}px)` }}>
       <div style={{ fontSize: 21, letterSpacing: 3, color: scene.accent, fontWeight: 900, marginBottom: 17 }}>{scene.kicker}</div>
