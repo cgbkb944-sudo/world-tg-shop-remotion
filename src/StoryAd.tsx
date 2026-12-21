@@ -11,10 +11,10 @@ const scenes = [
 
 const CatMascot: React.FC<{ frame: number }> = ({ frame }) => {
   const bob = Math.sin(frame / 10) * 9;
-  return <div style={{ position: "relative", width: 300, height: 330, transform: `translateY(${bob}px)`, filter: "drop-shadow(0 22px 24px #0009)" }}>
+  return <div style={{ position: "relative", width: 300, height: 330, transform: `translateY(${bob}px)`, filter: "drop-shadow(0 10px 12px #0007)" }}>
     <div style={{ position: "absolute", top: 26, left: 36, width: 86, height: 105, background: "#080d19", border: "3px solid #36e4ff", borderRadius: "18px 70px 10px 20px", transform: "rotate(-18deg)" }} />
     <div style={{ position: "absolute", top: 26, right: 36, width: 86, height: 105, background: "#080d19", border: "3px solid #36e4ff", borderRadius: "70px 18px 20px 10px", transform: "rotate(18deg)" }} />
-    <div style={{ position: "absolute", top: 72, left: 26, width: 248, height: 226, borderRadius: "48% 48% 44% 44%", background: "radial-gradient(circle at 50% 25%,#30445b,#080d19 72%)", border: "4px solid #36e4ff", boxShadow: "0 0 42px #168cff99,inset 0 0 28px #36e4ff22", display: "flex", justifyContent: "center" }}>
+    <div style={{ position: "absolute", top: 72, left: 26, width: 248, height: 226, borderRadius: "48% 48% 44% 44%", background: "radial-gradient(circle at 50% 25%,#30445b,#080d19 72%)", border: "4px solid #36e4ff", boxShadow: "0 0 18px #168cff55,inset 0 0 16px #36e4ff12", display: "flex", justifyContent: "center" }}>
       <div style={{ display: "flex", gap: 48, paddingTop: 89 }}>
         <div style={{ width: 30, height: 18, borderRadius: "50%", background: "#8affff", boxShadow: "0 0 24px #36e4ff" }} />
         <div style={{ width: 30, height: 18, borderRadius: "50%", background: "#8affff", boxShadow: "0 0 24px #36e4ff" }} />
@@ -27,10 +27,10 @@ const CatMascot: React.FC<{ frame: number }> = ({ frame }) => {
   </div>;
 };
 
-const ColtMascot: React.FC<{ frame: number }> = ({ frame }) => {
+const VoltMascot: React.FC<{ frame: number }> = ({ frame }) => {
   const bob = Math.sin(frame / 10 + 1.4) * 9;
   return <div style={{ position: "relative", width: 270, height: 325, transform: `translateY(${bob}px)`, filter: "drop-shadow(0 22px 24px #0009)" }}>
-    <div style={{ position: "absolute", top: 48, left: 27, width: 216, height: 214, borderRadius: 58, background: "linear-gradient(145deg,#345e9b,#101a35 70%)", border: "4px solid #9aaaff", boxShadow: "0 0 44px #6375ff88,inset 0 0 25px #aab8ff22" }}>
+    <div style={{ position: "absolute", top: 48, left: 27, width: 216, height: 214, borderRadius: 58, background: "linear-gradient(145deg,#345e9b,#101a35 70%)", border: "4px solid #9aaaff", boxShadow: "0 0 18px #6375ff44,inset 0 0 14px #aab8ff12" }}>
       <div style={{ position: "absolute", top: 67, left: 34, right: 34, height: 52, borderRadius: 28, background: "#071426", border: "2px solid #b4c1ff", display: "flex", alignItems: "center", justifyContent: "center", gap: 22 }}>
         <div style={{ width: 19, height: 19, borderRadius: "50%", background: "#a9f5ff", boxShadow: "0 0 18px #7ceaff" }} />
         <div style={{ width: 19, height: 19, borderRadius: "50%", background: "#a9f5ff", boxShadow: "0 0 18px #7ceaff" }} />
@@ -40,7 +40,7 @@ const ColtMascot: React.FC<{ frame: number }> = ({ frame }) => {
     <div style={{ position: "absolute", top: 17, left: 91, width: 92, height: 48, borderRadius: "22px 22px 8px 8px", background: "#1d3260", border: "3px solid #9db5ff" }} />
     <div style={{ position: "absolute", top: 119, left: 0, width: 39, height: 86, borderRadius: 22, background: "#203d70", border: "3px solid #8a9bff" }} />
     <div style={{ position: "absolute", top: 119, right: 0, width: 39, height: 86, borderRadius: 22, background: "#203d70", border: "3px solid #8a9bff" }} />
-    <div style={{ position: "absolute", bottom: 0, left: 0, right: 0, textAlign: "center", color: "#c2ccff", fontSize: 17, fontWeight: 900, letterSpacing: 4 }}>COLT</div>
+    <div style={{ position: "absolute", bottom: 0, left: 0, right: 0, textAlign: "center", color: "#c2ccff", fontSize: 17, fontWeight: 900, letterSpacing: 4 }}>VOLT</div>
   </div>;
 };
 
@@ -59,11 +59,11 @@ export const StoryAd: React.FC = () => {
   const rise = interpolate(local, [0, 24], [35, 0], { extrapolateRight: "clamp" });
   const pulse = 0.72 + Math.sin(f / 13) * 0.08;
   return <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 31%,#174b70 0%,#0a1c32 48%,#030812 100%)", fontFamily: "Arial,sans-serif", color: "#f5fbff", overflow: "hidden" }}>
-    <AbsoluteFill style={{ opacity: .25, backgroundImage: "linear-gradient(#36e4ff18 1px,transparent 1px),linear-gradient(90deg,#36e4ff18 1px,transparent 1px)", backgroundSize: "58px 58px", transform: `perspective(500px) rotateX(10deg) scale(1.3) translateY(${Math.sin(f/30)*8}px)` }} />
-    <div style={{ position: "absolute", top: 300, left: -180, width: 650, height: 650, borderRadius: "50%", border: "2px solid #36e4ff22", boxShadow: "0 0 80px #168cff22", transform: `scale(${pulse})` }} />
-    <div style={{ position: "absolute", top: 240, right: -210, width: 680, height: 680, borderRadius: "50%", border: "2px solid #8a9bff22", boxShadow: "0 0 90px #6375ff22", transform: `scale(${1.15-pulse/8})` }} />
+    <AbsoluteFill style={{ opacity: .09, backgroundImage: "linear-gradient(#36e4ff18 1px,transparent 1px),linear-gradient(90deg,#36e4ff18 1px,transparent 1px)", backgroundSize: "58px 58px", transform: `perspective(500px) rotateX(10deg) scale(1.3) translateY(${Math.sin(f/30)*8}px)` }} />
+    <div style={{ position: "absolute", top: 300, left: -180, width: 650, height: 650, borderRadius: "50%", border: "2px solid #36e4ff22", boxShadow: "0 0 28px #168cff12", transform: `scale(${pulse})` }} />
+    <div style={{ position: "absolute", top: 240, right: -210, width: 680, height: 680, borderRadius: "50%", border: "2px solid #8a9bff22", boxShadow: "0 0 30px #6375ff12", transform: `scale(${1.15-pulse/8})` }} />
     <div style={{ position: "absolute", top: 54, left: 48, right: 48, textAlign: "center", opacity: fadeIn }}>
-      <div style={{ fontSize: 24, fontWeight: 900, letterSpacing: 7, color: cyan, textShadow: "0 0 22px #36e4ff88" }}>WORLD TG SHOP</div>
+      <div style={{ fontSize: 24, fontWeight: 900, letterSpacing: 7, color: cyan, textShadow: "0 0 10px #36e4ff44" }}>WORLD TG SHOP</div>
       <div style={{ width: 180, height: 3, margin: "15px auto 0", borderRadius: 4, background: "linear-gradient(90deg,transparent,#43eaff,transparent)" }} />
     </div>
     <div style={{ position: "absolute", top: 255, left: 0, right: 0, display: "flex", justifyContent: "center", alignItems: "center", gap: 4, opacity: fadeIn }}>
@@ -79,7 +79,7 @@ export const StoryAd: React.FC = () => {
       <ProductPill icon="💎" label="TELEGRAM PREMIUM" color="#9b8cff" />
       <ProductPill icon="🎮" label="ИГРОВЫЕ КЛЮЧИ" color="#31e4bd" />
     </div> : null}
-    <div style={{ position: "absolute", bottom: 164, left: 58, right: 58, textAlign: "center", border: `1.5px solid ${scene.accent}aa`, borderRadius: 26, padding: "22px 12px", background: "linear-gradient(120deg,#071827ee,#102b42ee)", boxShadow: `0 0 38px ${scene.accent}33,inset 0 0 24px #ffffff08`, opacity: fadeIn }}>
+    <div style={{ position: "absolute", bottom: 164, left: 58, right: 58, textAlign: "center", border: `1.5px solid ${scene.accent}aa`, borderRadius: 26, padding: "22px 12px", background: "linear-gradient(120deg,#071827ee,#102b42ee)", boxShadow: `0 0 16px ${scene.accent}22,inset 0 0 12px #ffffff05`, opacity: fadeIn }}>
       <div style={{ fontSize: 31, fontWeight: 900, letterSpacing: 1 }}>@World_tg_shop_bot</div>
       <div style={{ fontSize: 24, color: cyan, marginTop: 9 }}>КАНАЛ: @world_tg_shop</div>
     </div>
